@@ -1,0 +1,187 @@
+body{
+    text-align: center;
+    background-color:white;
+    margin: 0px;
+    
+}
+.nav{
+    background-color: rgb(38, 38, 90);
+    padding:20px;
+}
+a{
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.snowman{
+    font-size: 80px;
+    animation: float 4s linear infinite;
+}
+@keyframes float{
+    0%, 100%{transform: translateY(0);}
+    50% {transform:translateY(-14px);}
+}
+.flower{
+    color:rgb(33, 33, 134);
+    font-size: 24px;
+}
+.hr{
+    width: 140px;
+}
+
+.card:hover{
+ transform: translateY(-6px);
+ box-shadow: 0 10px 20px rgb(255, 123, 74)
+}
+.btn{
+    border-radius: 25px;
+    background-color:red;
+    padding: 12px 24;
+    margin-top: 50px;
+    margin-bottom:50px;
+}
+.btn:hover{
+  background-color: red;
+  transform: scale(1.1);
+}
+
+.index{
+    background-color:azure
+}
+
+.november{
+    background-color:rgb(28, 28, 156)
+}
+
+.snowman2{
+    color: black
+}
+
+.html{
+    color:black
+}
+
+.happy{
+    color:black
+}
+
+.name{
+    color:black
+}
+
+.love{
+    color:black
+}
+
+.happy4{
+    color: black
+}
+
+.facts{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.box{
+     background-color: rgb(62, 219, 219);
+      border-radius: 10px;
+}
+     
+.card {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.card{
+    background-color:(103, 129, 129);
+    border-radius: 10px;
+}
+
+.card{
+    padding: 30px 22px;
+}
+.box, .card {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid #bcdcff;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(24, 24, 24, 0.5);
+    color: black;
+}
+
+div {
+    display: block;
+    unicode-bidi:isolate
+}
+
+.happy7{
+    background-color: blue;
+}
+
+.tree{
+    font-size: 80px;
+}
+.small{
+    color: skyblue
+}
+.hero-text{
+    color: white;
+    padding: 20px;
+}
+
+.section{
+    padding: 40px 50px;
+}
+
+.header2{
+    background-color: rgb(38, 38, 90);
+}
+.hr{
+    color: black;
+}
+header{
+     padding: 60px;
+}
+  
+.padding{
+background-color: rgb(255, 255, 255);
+}
+
+
+.my {
+    width:50px;
+}
+
+.section-ice{
+    background-color: rgb(33, 107, 218);
+}
+.dasaran{
+    width: 300px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.box, .card {
+    background: white;
+    border: 1px solid #bcdcff;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(25, 55, 109, 0.12);
+    transition: transform 0.3s;
+}
+
+.card {
+    padding: 30px 22px;
+}
+.width{
+     width: 500px;
+}
+
